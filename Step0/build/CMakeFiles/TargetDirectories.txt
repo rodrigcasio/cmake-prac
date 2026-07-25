@@ -1,0 +1,3 @@
+/home/rodrig/cmake-prac/Step0/build/CMakeFiles/hello.dir
+/home/rodrig/cmake-prac/Step0/build/CMakeFiles/edit_cache.dir
+/home/rodrig/cmake-prac/Step0/build/CMakeFiles/rebuild_cache.dir
