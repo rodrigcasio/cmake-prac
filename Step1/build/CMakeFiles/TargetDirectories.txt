@@ -1,8 +1,0 @@
-/home/rodrig/cmake-prac/Step1/build/CMakeFiles/edit_cache.dir
-/home/rodrig/cmake-prac/Step1/build/CMakeFiles/rebuild_cache.dir
-/home/rodrig/cmake-prac/Step1/build/Tutorial/CMakeFiles/Tutorial.dir
-/home/rodrig/cmake-prac/Step1/build/Tutorial/CMakeFiles/edit_cache.dir
-/home/rodrig/cmake-prac/Step1/build/Tutorial/CMakeFiles/rebuild_cache.dir
-/home/rodrig/cmake-prac/Step1/build/MathFunctions/CMakeFiles/MathFunctions.dir
-/home/rodrig/cmake-prac/Step1/build/MathFunctions/CMakeFiles/edit_cache.dir
-/home/rodrig/cmake-prac/Step1/build/MathFunctions/CMakeFiles/rebuild_cache.dir
